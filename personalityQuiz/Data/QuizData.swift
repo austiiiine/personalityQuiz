@@ -99,6 +99,65 @@ let quizQuestions: [Question] = [
       Option(text: "治癒他人", animal: .panda),
       Option(text: "極限耐力", animal: .penguin)
     ]
+  ),
+  Question(
+    text: "遇到不熟的人時，你通常會？",
+    options: [
+      Option(text: "先觀察一下再決定怎麼互動", animal: .cat),
+      Option(text: "努力保持禮貌，溫柔開場", animal: .rabbit),
+      Option(text: "露出害羞微笑但不太主動", animal: .puppy),
+      Option(text: "等對方先開口，慢慢熟起來", animal: .penguin)
+    ]
+  ),
+
+  Question(
+    text: "如果今天不用上課／上班，你最想做的是？",
+    options: [
+      Option(text: "窩在家恢復能量", animal: .cat),
+      Option(text: "整理房間或規劃行程", animal: .rabbit),
+      Option(text: "和喜歡的人一起出去走走", animal: .puppy),
+      Option(text: "追劇耍廢一整天", animal: .panda)
+    ]
+  ),
+
+  Question(
+    text: "和朋友發生小摩擦時，你會？",
+    options: [
+      Option(text: "先冷靜整理想法再說", animal: .penguin),
+      Option(text: "真誠聊聊，把心裡話講清楚", animal: .rabbit),
+      Option(text: "覺得委屈但等對方先找你", animal: .puppy),
+      Option(text: "想趕快和好、不喜歡有心結", animal: .panda)
+    ]
+  ),
+
+  Question(
+    text: "老師／主管突然指派新的挑戰任務，你的反應是？",
+    options: [
+      Option(text: "壓力大，但會默默把它做完", animal: .cat),
+      Option(text: "馬上查資料想做到最好", animal: .rabbit),
+      Option(text: "需要一點精神支持後開始做", animal: .puppy),
+      Option(text: "覺得有趣，想試試看", animal: .fox)
+    ]
+  ),
+
+  Question(
+    text: "在聚會上，你通常是？",
+    options: [
+      Option(text: "舒服聊天、不特別搶眼", animal: .cat),
+      Option(text: "照顧氣氛，讓大家放鬆", animal: .rabbit),
+      Option(text: "聽朋友講故事聽得很開心", animal: .puppy),
+      Option(text: "待在角落默默觀察大家", animal: .penguin)
+    ]
+  ),
+
+  Question(
+    text: "遇到需要做決定的狀況，你會？",
+    options: [
+      Option(text: "多想一下再動作", animal: .cat),
+      Option(text: "整理資訊、有邏輯地比較", animal: .penguin),
+      Option(text: "問問朋友的意見", animal: .puppy),
+      Option(text: "憑直覺快速選擇", animal: .fox)
+    ]
   )
 ]
 

@@ -250,19 +250,14 @@ struct ContentView: View {
 
     }
 
-//    if let (winnerType, _) = scores.max(by: { $0.value < $1.value }),
-//       let profile = animalProfiles[winnerType] {
-//
-//      finalResult = profile
-//    }
   }
 
   // func：再玩一次
   private func restartQuiz() {
-    // 選項順序隨機
-    questions = quizQuestions.map { q in
+    // 選項順序隨機，取 10 題
+    questions = quizQuestions.shuffled().prefix(10).map { q in
       Question(text: q.text, options: q.options.shuffled())
-    }.shuffled()
+    }
 
     currentIndex = 0
     scores = Dictionary(uniqueKeysWithValues: AnimalType.allCases.map { ($0, 0) })
