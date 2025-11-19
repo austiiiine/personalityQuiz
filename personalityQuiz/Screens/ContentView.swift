@@ -46,28 +46,91 @@ struct ContentView: View {
 
   // View：遊戲起始畫面
   private var startView: some View {
-    VStack(spacing: 20) {
-      Text("動物性格小測驗")
-        .font(.largeTitle.bold())
+    VStack(spacing: 0) {
 
-      Text("看看你是哪種小動物！")
-        .font(.title3)
-        .foregroundColor(.secondary)
+      Spacer().frame(height: 200)
 
-      // 開始測驗按鈕
+      // 主標題
+      ZStack {
+        VStack(spacing: 12) {
+          Text("測測你的動物塑")
+            .font(
+              Font.custom("FakePearl", size: 36)
+                .weight(.semibold)
+            )
+            .foregroundStyle(.cookie900)
+
+          Text("看看你的性格最像哪種小動物！")
+            .font(Font.custom("FakePearl", size: 20))
+            .foregroundStyle(.cookie900.opacity(0.7))
+        }
+
+        // 裝飾圖形
+        Image("star1")
+          .offset(x: 150, y: -10)
+          .opacity(0.8)
+          .zIndex(-1)
+        Image("star2")
+          .offset(x: -150, y: 30)
+          .opacity(0.8)
+          .zIndex(-1)
+      }
+
+      Spacer().frame(height: 48)
+
+      // 圖片
+      ZStack {
+        Image("cat")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: -120,y: 4)
+          .zIndex(3)
+
+        Image("rabbit")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: -70)
+
+        Image("puppy")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: -20)
+          .zIndex(3)
+
+        Image("panda")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: 30)
+
+        Image("penguin")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: 82)
+          .zIndex(3)
+
+        Image("fox")
+          .resizable().scaledToFit()
+          .frame(height: 90)
+          .offset(x: 128, y: 4)
+      }
+      .padding(.bottom, -10)
+
+      // 按鈕
       Button {
-        restartQuiz()        // 重置所有資料
-        gameState = .quiz    // 進入題目
+        restartQuiz()
+        gameState = .quiz
       } label: {
         Text("開始測驗")
-          .font(.title2.bold())
-          .padding()
-          .frame(maxWidth: .infinity)
-          .background(Color.blue.opacity(0.8))
-          .foregroundColor(.white)
-          .cornerRadius(12)
+          .font(
+            Font.custom("FakePearl", size: 24)
+              .weight(.medium)
+          )
+          .foregroundStyle(.mint100)
       }
+      .buttonStyle(PrimaryButtonStyle())
       .padding(.horizontal)
+
+      Spacer()
     }
   }
 
@@ -196,7 +259,11 @@ struct ContentView: View {
 
   // func：再玩一次
   private func restartQuiz() {
-    questions = quizQuestions.shuffled()
+    // 選項順序隨機
+    questions = quizQuestions.map { q in
+      Question(text: q.text, options: q.options.shuffled())
+    }.shuffled()
+
     currentIndex = 0
     scores = Dictionary(uniqueKeysWithValues: AnimalType.allCases.map { ($0, 0) })
     finalResult = nil
