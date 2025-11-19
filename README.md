@@ -6,28 +6,24 @@
 
 ## 專案架構
 
+```markdown
 📁 Components
    ├── AdjTagView.swift
-   
    ├── ProgressBarView.swift
-   
    └── QuestionCardView.swift
-   
+
 📁 Data
    ├── Models.swift
-   
    └── QuizData.swift
-   
+
 📁 Screens
    ├── ContentView.swift
-   
    ├── QuizView.swift
-   
    └── ResultView.swift
-   
-📁 Styles
 
+📁 Styles
    └── ButtonStyles.swift
+```
 
 ## Medium 文章
 【iOS SwiftUI 手機應用程式設計入門 #05】選擇題 App (tbu)
