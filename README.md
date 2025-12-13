@@ -26,4 +26,4 @@
 ```
 
 ## Medium 文章
-【iOS SwiftUI 手機應用程式設計入門 #05】選擇題 App (tbu)
+[【iOS SwiftUI 手機應用程式設計入門 #05】選擇題 App](https://medium.com/台大-cs-x-ios-app-程式設計/ios-swiftui-手機應用程式設計入門-05-選擇題-app-211a000c1e95)
